@@ -68,4 +68,4 @@ if __name__ == "__main__":
     scheduler.add_job(check_and_send, 'interval', minutes=1)  # 每分钟执行一次
     scheduler.start()
 
-    app.run(debug=True)
+    app.run(host='0.0.0.0')
