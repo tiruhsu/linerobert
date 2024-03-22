@@ -31,7 +31,7 @@ def delete_item(t):
     return redirect(url_for("home"))
 def send_line_message(text):
     url = 'https://notify-api.line.me/api/notify'
-    token = 'k7dYHzlRgyua5N2Jwn272Givwp4Jma4xIThSG7v7NxF'#<-測時群k開頭#'Xp7ruD96WOMmYR4btIaclRxSlesHIraVsfWLH361SRC'
+    token = 'Xp7ruD96WOMmYR4btIaclRxSlesHIraVsfWLH361SRC'#<-測時群k開頭'k7dYHzlRgyua5N2Jwn272Givwp4Jma4xIThSG7v7NxF'
     headers = {'Authorization': 'Bearer ' + token}
     data = {'message': text}  # 修改成您想发送的消息
 
